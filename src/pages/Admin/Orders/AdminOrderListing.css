@@ -1,0 +1,129 @@
+/* Main container with background image */
+.admin-order-listing {
+  padding: 20px;
+  background-color: #f0f7f6; /* Light grayish-blue background */
+  position: relative;
+}
+
+/* Background image applied to container using pseudo-element */
+.admin-order-listing::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('./../../../Images/back.jpg'); /* Replace with your background image */
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+}
+
+/* Column styling */
+.column {
+  margin: 20px;
+}
+
+/* Section title (Pending, Confirmed, Canceled) */
+.column h2 {
+  text-align: center;
+  background-color: #68a4d3; /* Soft blue background */
+  color: #fff;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 1.2rem;
+}
+
+/* Specific background colors for each order status */
+#h2-pending {
+  background-color: #ffad5e; /* Soft orange background */
+  color: #fff;
+  border-radius: 20px;
+}
+
+#h2-confirmed {
+  background-color: #4caf50; /* Green background */
+  color: #fff;
+  border-radius: 20px;
+}
+
+#h2-cancelled {
+  background-color: #f44336; /* Red background */
+  color: #fff;
+  border-radius: 20px;
+}
+
+/* Table styling */
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+/* Table headers styling */
+.order-table th,
+.order-table td {
+  padding: 14px;
+  text-align: center;
+  border: 1px solid #dcdcdc; /* Soft gray border */
+}
+
+/* Table header color */
+.order-table th {
+  background-color: #68a4d3; /* Soft blue header */
+  color: #fff;
+}
+
+/* Table data cells color */
+.order-table td {
+  background-color: #e1f3f1; /* Light cyan background */
+  color: #2d6a56; /* Dark greenish text */
+}
+
+/* Hover effect for table rows */
+.order-table tr:hover {
+  background-color: #b8f5d9; /* Soft light green on hover */
+}
+
+/* Confirm button styling */
+.confirm-button {
+  padding: 6px 12px;
+  background-color: #4caf50; /* Green button */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover effect for confirm button */
+.confirm-button:hover {
+  background-color: #45a049; /* Darker green on hover */
+}
+
+/* Disabled confirm button */
+.confirm-button.disabled {
+  background-color: #b0bec5; /* Gray button for disabled state */
+  cursor: not-allowed;
+}
+
+/* "See more" button styling */
+.see-more-button {
+  padding: 12px;
+  background-color: #0d7d6a; /* Deep teal button */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 12px;
+  display: block;
+  width: 100%;
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover effect for see more button */
+.see-more-button:hover {
+  background-color: #68a4d3; /* Soft blue on hover */
+}

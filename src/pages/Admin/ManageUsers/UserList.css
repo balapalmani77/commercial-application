@@ -1,0 +1,123 @@
+/* src/components/UserList.css */
+.user-list {
+  background-color: #ffffff; /* White background */
+  padding: 30px;
+  border-radius: 12px; /* Smooth rounded corners for a modern look */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Softer, more refined shadow */
+  width: 85%;
+  max-width: 700px;
+  margin: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Clean font */
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Fade-in effect for the user list */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Header Styling */
+.user-list .user-list-header {
+  color: #0A6847; /* Dark green for a professional touch */
+  font-size: 1.6rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+/* Subheading Styling */
+.user-list .user-list-subheading {
+  text-align: center;
+  margin: 8px 0;
+  font-size: 1.1rem;
+  color: #555; /* Slightly muted text for subheading */
+  font-weight: 500;
+}
+
+/* Styling for the unordered list */
+.user-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.user-list ul h3 {
+  text-align: center;
+  color: #999999; /* Light gray */
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-top: 20px;
+}
+
+/* User Item styling */
+.user-list .user-item {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+  transition: background-color 0.3s ease, transform 0.2s ease; /* Added smooth transform */
+  border-radius: 8px; /* Rounded corners for the user items */
+}
+
+.user-list .user-item:hover {
+  background-color: #F3CA52; /* Soft yellow shade for hover effect */
+  transform: translateX(5px); /* Slight horizontal shift on hover */
+}
+
+/* User profile picture styling */
+.user-item img {
+  border-radius: 50%; /* Circular profile picture */
+  width: 60px; /* Increased size for better visibility */
+  height: 60px;
+  object-fit: cover;
+  margin-right: 20px;
+  border: 2px solid #ddd; /* Soft border around the profile picture */
+  transition: border-color 0.3s ease;
+}
+
+.user-item img:hover {
+  border-color: #0A6847; /* Green border on hover */
+}
+
+/* User info styling */
+.user-list .user-item .user-info {
+  display: flex;
+  flex-direction: column;
+  color: #333; /* Dark text for readability */
+}
+
+.user-list .user-item .user-info .user-info-p {
+  text-align: left;
+  margin: 0;
+  font-size: 1rem;
+  color: #555; /* Slightly muted text for description */
+  font-weight: 400;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+  .user-list {
+    padding: 20px; /* Adjust padding for smaller screens */
+  }
+
+  .user-item {
+    flex-direction: column; /* Stack items vertically */
+    text-align: center;
+    padding: 15px;
+  }
+
+  .user-item img {
+    margin-bottom: 15px; /* Add space between image and user info */
+  }
+
+  .user-list .user-list-header {
+    font-size: 1.4rem; /* Adjust header size for smaller screens */
+  }
+
+  .user-list .user-list-subheading {
+    font-size: 1rem; /* Adjust subheading size */
+  }
+}
